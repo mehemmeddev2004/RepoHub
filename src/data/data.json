@@ -1,0 +1,36 @@
+{
+  "categories": {
+    "Developer": [
+      "git",
+      "build-essential",
+      "curl",
+      "nodejs",
+      "npm",
+      "python3",
+      "python3-pip",
+      "docker.io"
+    ],
+    "Multimedia": [
+      "vlc",
+      "ffmpeg",
+      "gimp",
+      "audacity"
+    ],
+    "Office": [
+      "libreoffice",
+      "evince"
+    ],
+    "Gaming": [
+      "steam",
+      "lutris"
+    ],
+    "Education": [
+      "anki"
+    ],
+    "General Use": [
+      "firefox",
+      "chromium-browser",
+      "htop"
+    ]
+  }
+}
